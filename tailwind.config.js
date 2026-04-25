@@ -48,6 +48,17 @@ module.exports = {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        lumina: "#4A90E2",
+        cyan: "#64D2FF",
+        signal: "#50C878",
+        lavender: "#A78BFA",
+        ash: "#8E8E93",
+        void: "#050507",
+        graphite: "#1A1A24",
+      },
+      fontFamily: {
+        sans: ['Geist Sans', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        mono: ['Geist Mono', 'SF Mono', 'Fira Code', 'monospace'],
       },
       borderRadius: {
         xl: "calc(var(--radius) + 4px)",
@@ -58,6 +69,8 @@ module.exports = {
       },
       boxShadow: {
         xs: "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+        glow: "0 0 30px rgba(74, 144, 226, 0.15)",
+        "glow-strong": "0 0 60px rgba(74, 144, 226, 0.3)",
       },
       keyframes: {
         "accordion-down": {
@@ -72,11 +85,16 @@ module.exports = {
           "0%,70%,100%": { opacity: "1" },
           "20%,50%": { opacity: "0" },
         },
+        "marquee": {
+          "0%": { transform: "translateX(0%)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
         "caret-blink": "caret-blink 1.25s ease-out infinite",
+        "marquee": "marquee 30s linear infinite",
       },
     },
   },
